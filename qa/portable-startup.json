@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "testedAt": "2026-11-29T05:52:12.572Z",
+  "node": "v22.23.1",
+  "environment": "linux",
+  "scope": "Fresh temporary folder containing dist, package.json, and the dependency-free static server; no node_modules copied.",
+  "htmlStatus": 200,
+  "assets": [
+    {
+      "path": "./assets/index-CV43JlCm.js",
+      "status": 200,
+      "characters": 667408
+    },
+    {
+      "path": "./assets/index-C9SWSM3b.css",
+      "status": 200,
+      "characters": 41944
+    }
+  ],
+  "postStatus": 405
+}

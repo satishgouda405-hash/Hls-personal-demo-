@@ -1,0 +1,19 @@
+{
+  "tested": "Production build on local static server; Chromium; fictional QA data only.",
+  "initialAssetRequests": [
+    {
+      "url": "http://127.0.0.1:4173/",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-CV43JlCm.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-C9SWSM3b.css",
+      "method": "GET"
+    }
+  ],
+  "interactionHttpRequests": [],
+  "observation": "No HTTP requests during goal creation, draft entry, preservation, self-check, goal review, export, and local restore."
+}

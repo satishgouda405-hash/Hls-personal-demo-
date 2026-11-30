@@ -1,0 +1,30 @@
+[
+  {
+    "screen": "Today",
+    "violations": []
+  },
+  {
+    "screen": "Catalogue",
+    "violations": []
+  },
+  {
+    "screen": "Goal editor",
+    "violations": []
+  },
+  {
+    "screen": "Task workspace",
+    "violations": []
+  },
+  {
+    "screen": "Self-check",
+    "violations": []
+  },
+  {
+    "screen": "Local data",
+    "violations": []
+  },
+  {
+    "screen": "Erase confirmation dialog",
+    "violations": []
+  }
+]
