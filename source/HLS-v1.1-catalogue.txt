@@ -1,0 +1,476 @@
+HUMAN LEVELING SYSTEM (HLS) VERSION 1.1 — MVP CONTENT PACK Status:
+Controlled-pilot specification | Date: 10 November 2026
+
+PURPOSE This pack defines the first practical assessment content for
+HLS. It covers all eight attributes with three pilot capabilities each,
+sample tasks, observable scoring criteria, evidence rules, reviewer
+guidance, accessibility, safety, appeals, and pilot calibration.
+
+This is experimental, not a scientifically validated test. It must not
+be used for hiring, admission, lending, insurance, medical/legal
+decisions, or ranking human worth. The pilot displays capability
+profiles and evidence, not definitive 0–100 attribute levels.
+
+1.  PILOT RULES
+
+Eight attributes: PHY Physical Capacity; COG Cognitive Capability; KNO
+Knowledge; SKL Practical Skills; EMT Emotional Skills; SOC Social
+Capability; FIN Financial Capability; EXE Execution and Self-Management.
+
+Evidence labels: - SELF-REPORTED: participant describes the work; useful
+context, weak proof alone. - AI-ASSISTED: AI helped; record what AI did
+and what the participant contributed. - MEASURED: a tool or structured
+test recorded a result; record conditions. - OBSERVED: reviewer directly
+watched or reviewed a clear work sample. - INDEPENDENTLY VERIFIED:
+trained/qualified reviewer or reliable external record confirmed it
+through a defined process. Multiple labels can apply. AI output alone
+does not prove the participant’s skill.
+
+Confidence: - LOW: incomplete, narrow, unclear, or mainly self-report
+evidence. - MODERATE: relevant and clear evidence, but limited sample or
+conditions. - HIGH: clear evidence across more than one relevant
+opportunity/context. Confidence describes evidence, not the person.
+
+Task result bands: - NOT YET SHOWN: target capability not shown to the
+required standard in this task. - DEVELOPING: some relevant parts shown,
+but important support/correction needed. - FUNCTIONAL: essential
+practical requirements met with reasonable independence. - STRONG:
+requirements met reliably, with adaptation, checking, or transfer. Also
+allow NOT ASSESSED, INSUFFICIENT EVIDENCE, and NOT APPLICABLE / ADAPTED
+TASK. Do not convert bands into hidden numbers or average unlike tasks.
+
+Assistance: S0 independent with normal instructions; S1 one or two
+clarifying prompts; S2 repeated prompts/examples/step-by-step guidance;
+S3 another person or tool performed important parts. Support is not
+shameful; record it.
+
+2.  MASTER PILOT CAPABILITY REGISTER
+
+PHY: PHY-01 Functional Strength and Movement — safely move one’s body or
+an appropriate load for a practical task, with control and suitable
+effort; not a body-size or maximum-lift contest. PHY-02 Aerobic Activity
+and Pacing — sustain personally appropriate activity at manageable
+effort and recover appropriately; not a race or medical diagnosis.
+PHY-03 Mobility, Balance, and Coordination — use available movement and
+coordination for a relevant daily task; adapt for disability, injury,
+equipment, and environment.
+
+COG: COG-01 Reasoning and Problem Solving — understand a problem,
+identify relevant information, consider options, and reach a reasoned
+solution. COG-02 Attention and Working With Information — follow short
+instructions, retain relevant information, and check omissions; not an
+attention or intelligence test. COG-03 Learning and Error Correction —
+learn an unfamiliar simple process, use feedback, and improve a second
+attempt.
+
+KNO: KNO-01 Everyday Quantitative Literacy — interpret quantities,
+percentages, units, tables, and practical calculations. KNO-02
+Information and Media Evaluation — check claims, assess sources,
+distinguish evidence from opinion, and notice uncertainty. KNO-03
+Practical Health and Safety Knowledge — identify basic safety principles
+and choose a sensible next step; not a professional qualification.
+
+SKL: SKL-01 Digital Task Completion — complete a defined phone/computer
+task, manage files or information, and check the result. SKL-02 Clear
+Communication and Documentation — create a clear message or record that
+gives the reader needed information. SKL-03 Practical Troubleshooting —
+define a problem, test safe causes, record changes, and choose a next
+step.
+
+EMT: EMT-01 Emotion Awareness and Reflection — describe an emotional
+response, possible trigger, and distinction between observation and
+interpretation; no diagnosis or forced disclosure. EMT-02 Regulation and
+Coping Choice — identify a safe, personally suitable response to
+manageable stress; goal is flexible response, not constant calm. EMT-03
+Recovery, Boundaries, and Help-Seeking — recognise limits, recover
+appropriately, set a boundary, or seek support.
+
+SOC: SOC-01 Listening and Understanding — listen, ask clarifying
+questions, and fairly summarise another person’s stated point. SOC-02
+Cooperation and Shared Work — agree roles, contribute reliably, share
+information, and handle a changed plan. SOC-03 Disagreement and Boundary
+Communication — express a different view or limit respectfully and seek
+a safe next step.
+
+FIN: FIN-01 Budget and Cash-Flow Planning — list income/expenses,
+distinguish fixed/flexible costs, and make a realistic short-term plan.
+FIN-02 Borrowing, Fees, and Product Comparison — compare total
+repayment, fees, terms, and risks before deciding whether to borrow.
+FIN-03 Scam and Risk Awareness — notice warning signs, pause, verify
+through a trusted channel, and protect private information.
+
+EXE: EXE-01 Goal Breakdown and Planning — turn a goal into steps,
+identify resources, and set a realistic sequence. EXE-02 Starting,
+Consistency, and Progress Tracking — begin a task, make progress over an
+agreed period, and keep an honest record. EXE-03 Completion and Quality
+Check — deliver an output, check requirements, correct issues, and
+communicate completion/blockers.
+
+3.  COMMON ASSESSMENT RUBRIC
+
+Judge each task on four dimensions: UNDERSTANDING — Not yet shown: does
+not understand after reasonable clarification; Developing: partial
+understanding; Functional: understands goal and constraints; Strong:
+restates goal/success conditions and notices ambiguity. METHOD — Not yet
+shown: no relevant/safe method; Developing: relevant attempt but
+substantial prompting; Functional: suitable method with reasonable
+independence; Strong: efficient safe method and adapts. RESULT — Not yet
+shown: no usable result/essential requirements missed; Developing:
+partly usable with important errors; Functional: essential requirements
+met; Strong: reliable result including variation/edge case. CHECKING —
+Not yet shown: no check/obvious issue missed; Developing: checks only
+when prompted; Functional: checks key requirements; Strong: checks
+independently and uses feedback. Do not mechanically average dimensions.
+Reviewer assigns a band and explains why. A critical safety failure
+prevents Functional or Strong for that attempt.
+
+4.  TASKS AND SPECIFIC SCORING CRITERIA
+
+4.1 PHY PHY-01 SAFE FUNCTIONAL MOVEMENT Task: Choose a safe daily
+movement, such as moving a light object between surfaces, suitable
+sit-to-stand, or an accessible equivalent. Evidence: task/setup, support
+used, observed control/comfort, effort report. Not yet shown: unsafe or
+cannot complete chosen form; Developing: partial, substantial
+cues/setup; Functional: controlled comfortable movement; Strong:
+consistent, adjusts setup and explains safe limits.
+
+PHY-02 SELF-PACED AEROBIC ACTIVITY Task: Choose familiar low-risk
+activity and agree modest duration/route; sustainable pacing, not
+maximum performance. Evidence: activity, duration if measured, effort,
+pacing/stopping. Not yet shown: unsafe pacing/ignores stop signals;
+Developing: inconsistent pacing/support needed; Functional: sustains
+manageable effort and adjusts; Strong: paces reliably and explains
+adaptation.
+
+PHY-03 BALANCE / COORDINATION Task: Safe daily task such as reaching
+with support, navigating visible obstacles, or simple object handling.
+Evidence: task, environment, aids, control, adaptations. Not yet shown:
+unsafe choice/cannot complete setup; Developing: partial with repeated
+cues; Functional: safe completion using supports; Strong: consistent
+control and selects safer adaptations.
+
+Physical safety: No maximal exertion, pain tolerance, unstable surfaces,
+eyes-closed balance, dehydration, heat exposure, or pushing through
+pain. Stop for chest pain, faintness, severe breathlessness, sudden
+weakness, sharp pain, or other concerning symptoms. Do not diagnose;
+encourage appropriate medical help. Never compare raw speed/distance
+without context.
+
+4.2 COG COG-01 PRACTICAL REASONING Task: Scenario with 5–7 facts, three
+errands, fixed appointment, limited transport, 90 minutes; propose plan,
+then change one constraint. Evidence: plan, facts, trade-offs,
+adaptation. Not yet shown: ignores key constraint; Developing: some
+constraints but gaps; Functional: workable plan; Strong: explains
+trade-offs/uncertainty and adapts. Multiple plans can be valid.
+
+COG-02 INSTRUCTION FOLLOWING Task: Give 4–6 short instructions with one
+important condition; harmless simulated task. Evidence: steps,
+omissions, self-check, clarifying questions. Not yet shown: misses
+essential condition and does not clarify; Developing: repeated
+reminders; Functional: follows steps and checks; Strong: organises
+instructions and catches ambiguity. Not an ADHD or IQ test.
+
+COG-03 LEARN AND IMPROVE Task: Teach unfamiliar sorting rule or simple
+interface; practice, feedback, second attempt with changed example.
+Evidence: first attempt, feedback, second attempt, explanation. Not yet
+shown: cannot apply rule/use feedback; Developing: partial improvement;
+Functional: improved application; Strong: explains, corrects, transfers.
+Allow time; do not reward speed over understanding.
+
+4.3 KNO KNO-01 EVERYDAY NUMERACY Task: Fictional shopping/household
+example with prices, quantities, discount, optional unit conversion;
+calculator allowed if realistic. Evidence: answer, method,
+units/assumptions, check. Not yet shown: major error unrecognised;
+Developing: material error; Functional: correct practical solution and
+method; Strong: second check or notices ambiguity. Speed is not primary.
+
+KNO-02 CHECK A CLAIM Task: Two fictional sources, one with
+author/date/evidence and one weak or missing context. Ask what
+can/cannot be concluded. Evidence: comparison, claim/evidence
+distinction, uncertainty, verification. Not yet shown: trusts
+confidence/virality alone; Developing: notices weakness but overclaims;
+Functional: cautious source comparison; Strong: identifies missing
+evidence/bias and independent verification.
+
+KNO-03 SAFETY KNOWLEDGE Task: Non-emergency fictional electrical,
+food-storage, or unwell-person scenario; identify safe first steps, what
+not to do, when to seek help. Evidence: hazards, safe steps, avoided
+risks, escalation. Not yet shown: clearly unsafe advice; Developing:
+misses important step; Functional: sensible safe steps and escalation;
+Strong: prioritises hazards and states knowledge limits. No advanced
+medical/electrical testing; calling a professional may be correct.
+
+4.4 SKL SKL-01 DIGITAL WORKFLOW Task: On phone/computer create named
+document, save to correct folder, retrieve, and export/share in
+simulation. Evidence: output, name/location, retrieval, privacy check.
+Not yet shown: no output/serious privacy mistake; Developing: partial
+with step-by-step help; Functional: completes and retrieves; Strong:
+checks and explains safe sharing. No paid software/device brand
+requirement.
+
+SKL-02 CLEAR MESSAGE Task: Message fictional service provider: problem,
+relevant facts, what tried, requested next step. Evidence: message,
+completeness, clarity, suitable tone. Not yet shown: reader cannot
+identify issue/request; Developing: important facts unclear; Functional:
+understandable with clear request; Strong: concise, organised,
+respectful, anticipates questions. Strongest language allowed; English
+fluency is not the target.
+
+SKL-03 SAFE TROUBLESHOOTING Task: Harmless issue such as app not
+opening; define problem, list causes, test one safe step at a time,
+decide when to stop. Evidence: problem statement, tests, change log,
+stopping decision. Not yet shown: risky changes/no record; Developing:
+loses track or changes many things; Functional: systematic safe tests;
+Strong: clear hypothesis, one variable at a time, knows when to
+escalate.
+
+4.5 EMT EMT-01 PRIVATE REFLECTION Task: Fictional low-intensity scenario
+or non-sensitive example chosen by participant; describe event, feeling,
+possible trigger, uncertainty. Evidence: participant-controlled summary;
+fact/interpretation distinction. Not yet shown: no relevant reflection
+or prompt unsuitable; Developing: general feeling only; Functional:
+feeling and possible trigger without certainty; Strong: distinguishes
+facts/feelings/interpretations and alternative explanations. No
+trauma/diagnosis disclosure; may skip.
+
+EMT-02 COPING CHOICE Task: Fictional manageable stress; identify two
+safe responses, choose one, explain when it may/may not help. Evidence:
+options, choice, safety reasoning, backup. Not yet shown: harmful
+response and cannot identify safer option; Developing: safe option but
+vague use; Functional: safe suitable choice; Strong: compares options
+and adapts. No single technique suits everyone.
+
+EMT-03 BOUNDARY / HELP-SEEKING Task: Fictional overload scenario; draft
+boundary or identify support person/service. Evidence: plan, clarity,
+safety, backup. Not yet shown: no safe route; Developing: limit
+recognised but vague next step; Functional: clear limit or support
+request; Strong: considers consequences and backup. No real crisis
+disclosure required.
+
+4.6 SOC SOC-01 LISTEN AND SUMMARISE Task: Reviewer gives neutral
+two-minute viewpoint; participant asks questions and summarises; speaker
+confirms/corrects. Evidence: questions, summary, corrections, response.
+Not yet shown: repeatedly misrepresents without checking; Developing:
+misses key point; Functional: fair summary and useful question; Strong:
+captures concern, checks, updates without defensiveness. Do not score
+accent, eye contact, extroversion, speed.
+
+SOC-02 COOPERATIVE MINI-PROJECT Task: Two or more participants plan a
+small fictional project with roles; introduce a reasonable change.
+Evidence: roles, contribution, sharing, adaptation. Not yet shown:
+blocks task/disregards role; Developing: reminders needed; Functional:
+completes role/adapts; Strong: clarifies roles and supports fair
+participation. Do not reward domination or penalise quiet contributors.
+
+SOC-03 RESPECTFUL DISAGREEMENT Task: Low-stakes fictional disagreement;
+state own view, acknowledge other view, propose next step/boundary.
+Evidence: own view, acknowledgement, language, next step. Not yet shown:
+threats/coercion/personal attacks; Developing: struggles to acknowledge
+or propose next step; Functional: respectful disagreement and workable
+step; Strong: finds shared interests and maintains boundary. Never
+require unsafe confrontation.
+
+4.7 FIN FIN-01 FICTIONAL BUDGET Task: Fictional monthly income/expenses;
+organise costs, calculate remainder, identify shortfall/surplus, propose
+adjustment. Evidence: budget, arithmetic, priorities, assumptions. Not
+yet shown: misses essentials/shortfall; Developing:
+calculation/prioritisation gaps; Functional: workable budget/trade-offs;
+Strong: includes irregular costs/buffer and adapts. No real
+statements/account details; no shaming debt or low income.
+
+FIN-02 COMPARE FICTIONAL LOANS Task: Two fictional offers with
+principal, interest, term, processing/late fees, total repayment;
+compare and identify missing info. Evidence: cost, fees/terms,
+affordability, caveats. Not yet shown: chooses only smallest
+instalment/ignores costs; Developing: misses term; Functional: compares
+total repayment and risks; Strong: checks assumptions and explains when
+not borrowing is safer. Educational only, not personal advice.
+
+FIN-03 SCAM WARNING Task: Fictional urgent message asks for
+payment/password/OTP/sensitive data; identify signs and safe
+verification. Evidence: warning signs, protected data, independent
+verification, report/block. Not yet shown: shares secrets/pays without
+checking; Developing: senses risk but no safe route; Functional: pauses
+and verifies through independently found official channel; Strong:
+identifies manipulation and knows reporting. Never click real suspicious
+links or send money.
+
+4.8 EXE EXE-01 GOAL TO PLAN Task: Small goal/deadline; define output,
+steps, effort, dependencies, risks, first action. Evidence: goal,
+sequence, estimates, dependencies. Not yet shown: no actionable steps;
+Developing: misses order/dependencies; Functional: realistic sequence
+and first action; Strong: checkpoints, fallback, completion check.
+
+EXE-02 PROGRESS LOG Task: Participant-chosen task over 3–7 days; log
+intended/actual action, blocker, adjustment. Daily activity not
+required. Evidence: plan, dated notes, blockers, changes, reflection.
+Not yet shown: no usable record or no alternative to unsuitable task;
+Developing: unclear log; Functional: honest progress and adjustment;
+Strong: identifies pattern and sustainable next step. No streak
+obsession or overwork.
+
+EXE-03 FINISH AND CHECK Task: Deliverable with 3–5 requirements; submit,
+check, correct one issue, communicate completion/blocker. Evidence:
+deliverable, checklist, correction, status. Not yet shown: no
+delivery/status and essential requirements missing; Developing: partial,
+prompting needed; Functional: delivers/checks/communicates; Strong:
+independently corrects issue and documents limits.
+
+5.  SCORING EXAMPLES
+
+A. AI-assisted message: may be Functional if participant checks facts
+and owns final message; label AI-assisted and record support. B. One
+excellent numeracy problem: task may be Strong, but capability
+confidence remains limited until varied evidence. C. Budget claim
+without task evidence: Not Assessed or low-confidence self-report, not
+Not Yet Shown. D. Internet outage: assess honest tracking and
+adjustment, not the external outage. E. Pain during movement: stop;
+record “stopped for safety”; offer adaptation or no result. F.
+Respectful boundary: Functional/Strong depending on clarity and context.
+G. Heavy prompting: likely Developing with S2/S3, not independent
+Functional. H. Different valid plans: both may be Functional if both
+meet constraints; judge reasoning, not reviewer preference.
+
+6.  REVIEWER GUIDE
+
+Before: explain purpose, steps, time, evidence, pause/stop rights; ask
+about adaptations; use consistent instructions; remove irrelevant
+barriers; state allowed tools.
+
+During: observe only relevant behaviour; do not coach unless learning is
+part of task; record prompts/tools/conditions; stop unsafe tasks; do not
+infer personality, motivation, intelligence, honesty, or mental health
+from appearance or one behaviour.
+
+After: invite context; separate observations from interpretation;
+explain band; give one strength and next step; allow corrections; store
+minimum evidence.
+
+Bias check: - Would I score similarly across age, accent, gender,
+income, body size, education? - Am I rewarding confidence/charisma
+instead of the capability? - Did I confuse tool access with skill? - Did
+I mistake disability-related difference for lack of competence? - Did I
+judge my preferred method instead of result? - Did I consider
+conditions? - Is my conclusion stronger than evidence?
+
+Reviewer record: Capability ID; task/rubric version; date; adaptation;
+conditions; evidence types; observed facts; support S0–S3; band;
+confidence; reason; limitations; participant correction/context; next
+step; reviewer role/ID; review status.
+
+Physical reviewers need basic safety competence. Emotional assessment is
+not therapy. Financial assessment is not personal financial advice.
+Specialist claims require qualified review or must not be made.
+
+7.  ACCESSIBILITY, FAIRNESS, SAFETY
+
+Offer text/speech, larger text, screen-reader-compatible instructions,
+extra time, breaks, alternative input, strongest language,
+low-bandwidth/offline options. Do not require paid devices,
+subscriptions, transport, gym access, or private room unless essential.
+Record adaptations without automatically lowering result. Change tasks
+that measure irrelevant barriers.
+
+Physical: seated/supported/low-impact alternatives; no maximal exertion,
+pain tolerance, unsafe balance, heat/dehydration, or pushing through
+pain. Cognitive/knowledge: clear language, explain terms, allow
+processing time; no IQ/diagnosis inference. Practical: accept
+phone/computer/assistive technology; no brand requirement; record AI.
+Emotional: fictional scenarios, no forced disclosure, allow
+skip/replace; stop if distress arises and offer support, not therapy.
+Social: accept speech/text/sign/assistive communication; do not score
+eye contact, extroversion, accent, cultural performance. Financial:
+fictional data; never collect passwords, OTPs, logins, card numbers, or
+unnecessary statements; wealth is not capability. Execution: account for
+caregiving, shifts, disability, illness, connectivity; reward honest
+reporting and safe rest; no streak penalties.
+
+8.  EVIDENCE QUALITY
+
+Breadth: High confidence should not come from one narrow example unless
+the capability is narrow and task robust. Prefer multiple attempts, task
+plus variation, or different supporting evidence types. Freshness:
+record dates; do not impose universal expiry yet. Mark older evidence
+when tools or circumstances materially change. Contradictions: do not
+average a Strong and Not Yet Shown result. Check task
+differences/conditions, record conflict, run a third targeted task if
+useful, keep confidence lower until resolved. AI/tools: record tool,
+what it generated/checked, participant’s independent
+decisions/changes/verifications, and whether permitted. AI output alone
+is not proof. Privacy: prefer short result records over raw files. Do
+not upload sensitive emotional/financial content. Implement access,
+retention, export, deletion before collecting real evidence.
+
+9.  APPEALS
+
+Participants may request factual correction, review of
+adaptation/accessibility, second reviewer, equivalent retake, or removal
+of evidence under stated pilot rules. Process: participant identifies
+dispute; pause external/public use; different reviewer checks
+task/evidence/rubric/context; uphold/revise/mark insufficient; record
+reason; explain plainly. Example: English grammar caused a low
+communication result. Reassess the message in participant’s strongest
+language or agreed translation. If meaning and request were clear,
+revise and fix rubric if it rewarded English unnecessarily.
+
+10. PILOT CALIBRATION
+
+Stage A reviewer dry run: two reviewers independently score fictional
+cases; discuss unclear wording before recruitment. Stage B usability
+pilot: small voluntary adult group; explain experimental status; test
+clarity, time, accessibility, comfort. Do not recruit before
+safety/privacy ready. Stage C consistency: two reviewers score same
+evidence; compare agreement; investigate disagreements, do not average
+them away; revise and repeat. Stage D usefulness: check tasks represent
+capability and are not dominated by
+language/device/education/familiarity; check next steps are useful;
+remove weak tasks. Stage E controlled revision: change one major rubric
+element at a time; record reasons; preserve versions; do not compare
+versions without equivalence checks.
+
+Metrics: completion rate/time; clarity/comfort; accommodation
+requests/fulfilment; insufficient evidence rate; reviewer
+agreement/disagreement; appeals/outcomes; safety/privacy incidents;
+usefulness of next steps. High completion does not prove validity.
+
+Do not enable numeric levels until definitions, instructions, safety,
+accessibility, reviewer consistency, participant understanding,
+privacy/export/deletion, and bias review pass.
+
+Versioning: 1.1.0 initial pack; 1.1.1 wording-only correction; 1.2.0
+task/rubric change affecting results; 2.0.0 major framework/scoring
+redesign. Store exact task and rubric versions with each assessment.
+
+11. NOT YET DEFINED
+
+Do not invent numeric 0–100 levels, universal XP awards, level
+thresholds, decay/refresh formulas, overall score, public rankings,
+credentials, assessor certification, or medical/psychological/financial
+interpretations before pilot evidence.
+
+12. IMPLEMENTATION HANDOFF CHECKLIST
+
+[ ] Store 24 definitions and versions. [ ] Store tasks/rubrics
+separately from participant results. [ ] Support evidence/confidence
+labels and S0–S3. [ ] Support Not Assessed and Insufficient Evidence. [
+] Store adaptations, task conditions, reviewer reasoning. [ ] Store
+participant corrections and appeals. [ ] No overall human score or
+numeric attribute levels in pilot. [ ] Private evidence hidden by
+default. [ ] Export/deletion controls before real evidence collection. [
+] Fictional data for development and QA. [ ] Low-end Android/slow
+connection support. [ ] Keyboard/screen-reader tests where supported. [
+] Translation workflow before multilingual assessment. [ ] Safety stop
+instructions for physical tasks. [ ] Skip/replace sensitive emotional
+prompts. [ ] AI/tool-use disclosure.
+
+13. NEXT DELIVERABLE
+
+HLS v1.2 — Pilot Operations and Build Ticket Pack: participant journey
+and consent; reviewer onboarding; data fields and event definitions;
+screen acceptance criteria; task assignment and retakes; evidence
+retention/deletion; QA tests; release gates; pilot reporting.
+
+Only after v1.2 is stable should implementation begin. Numeric levels
+and XP balancing remain disabled until pilot results justify them.
+
+END OF HLS v1.1
